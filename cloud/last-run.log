@@ -1,14 +1,14 @@
-03:49:13 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
-03:49:13 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
-03:49:13 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
-03:49:13 page: <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">
-03:49:14 Making 2 episode(s)
-03:49:14 Episode 1: writing script
-03:51:43 page: Failed to load resource: the server responded with a status of 503 ()
-03:52:05 page: Failed to load resource: the server responded with a status of 503 ()
-03:52:26 page: Failed to load resource: the server responded with a status of 503 ()
-03:52:48 page: Failed to load resource: the server responded with a status of 503 ()
-03:53:09 page: Failed to load resource: the server responded with a status of 503 ()
-03:53:37 page: Failed to load resource: the server responded with a status of 503 ()
-03:53:57 FAILED: Gemini kept saying busy. Try again in a few minutes.
-03:53:57 Finished: 0 episode(s)
+08:33:01 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
+08:33:01 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
+08:33:01 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+08:33:01 page: <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">
+08:33:01 Making 2 episode(s)
+08:33:01 Episode 1: writing script
+08:33:05 page: Failed to load resource: the server responded with a status of 503 ()
+08:33:28 page: Failed to load resource: the server responded with a status of 503 ()
+08:33:53 page: Failed to load resource: the server responded with a status of 503 ()
+08:34:14 page: Failed to load resource: the server responded with a status of 503 ()
+08:34:36 page: Failed to load resource: the server responded with a status of 503 ()
+08:35:19 page: Failed to load resource: the server responded with a status of 503 ()
+08:35:39 FAILED: Gemini kept saying busy. Try again in a few minutes.
+08:35:39 Finished: 0 episode(s)

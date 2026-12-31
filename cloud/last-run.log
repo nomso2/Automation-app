@@ -1,43 +1,93 @@
-14:49:40 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
-14:49:40 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
-14:49:40 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
-14:49:40 page: <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">
-14:49:40 Making 2 episode(s)
-14:49:40 Episode 1: writing script
-14:53:46 page: Script try 1: 4 scenes, 173 words (want 138)
-14:53:46 page: SCRIPT: 4 scenes, 17 lines, 173 words; actions: Victoria slams a cracked tactical tablet onto the metal desk, sending shattered glass skittering across the files. | Julian storms off toward the exit as Aria chases after him, forcefully slamming the heavy steel door shut to block his escape. | Julian
-14:53:47 page: Failed to load resource: the server responded with a status of 402 ()
-14:53:47 page: Scene 1: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
-14:53:47 page: Failed to load resource: the server responded with a status of 402 ()
-14:53:47 page: Scene 3: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
-14:53:48 page: Failed to load resource: the server responded with a status of 402 ()
-14:53:48 page: Scene 4: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
-14:53:48 page: Failed to load resource: the server responded with a status of 400 ()
-14:53:48 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:53:48 page: Failed to load resource: the server responded with a status of 400 ()
-14:53:48 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:53:56 page: Failed to load resource: the server responded with a status of 400 ()
-14:53:56 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:53:56 page: Failed to load resource: the server responded with a status of 400 ()
-14:53:56 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:54:05 page: Failed to load resource: the server responded with a status of 400 ()
-14:54:05 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:54:05 page: Failed to load resource: the server responded with a status of 400 ()
-14:54:05 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:54:14 page: Failed to load resource: the server responded with a status of 400 ()
-14:54:14 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:54:15 page: Failed to load resource: the server responded with a status of 400 ()
-14:54:15 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
-14:55:49 page: SHOTS: 1:none 2:move-run 3:none 4:none
-14:55:49 Joining 3145 frames (104.8 s)
-14:56:05 LENGTH: 104.810998 s
-14:56:05 Episode 103 done: Tempting the Ruthless CEO - Episode 103: The Blood Bargain
-14:56:05 Episode 2: writing script
-14:56:06 page: Failed to load resource: the server responded with a status of 503 ()
-14:57:32 page: Failed to load resource: the server responded with a status of 503 ()
-15:07:05 page: Failed to load resource: the server responded with a status of 503 ()
-15:07:29 page: Failed to load resource: the server responded with a status of 503 ()
-15:07:50 page: Failed to load resource: the server responded with a status of 503 ()
-15:08:10 page: Failed to load resource: the server responded with a status of 503 ()
-15:08:30 FAILED: Gemini kept saying busy. Try again in a few minutes.
-15:08:31 Finished: 1 episode(s)
+14:59:49 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
+14:59:49 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)
+14:59:49 page: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+14:59:49 page: <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">
+14:59:49 Making 2 episode(s)
+14:59:49 Episode 1: writing script
+15:04:38 page: Script try 1: 5 scenes, 199 words (want 138)
+15:04:38 page: SCRIPT: 5 scenes, 18 lines, 199 words; actions: Sebastian raises a glowing syndicate detonator tablet, smirking as Julian hurls a crystal decanter that shatters violently across the marble floor right at Sebastian's polished shoes. | Victoria storms up behind Sebastian and slaps him violently across
+15:04:38 page: Failed to load resource: the server responded with a status of 402 ()
+15:04:39 page: Scene 1: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:04:39 page: Failed to load resource: the server responded with a status of 402 ()
+15:04:39 page: Scene 2: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:04:39 page: Failed to load resource: the server responded with a status of 402 ()
+15:04:39 page: Scene 4: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:04:39 page: Failed to load resource: the server responded with a status of 402 ()
+15:04:39 page: Scene 5: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:04:39 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:39 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:04:39 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:39 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:04:48 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:48 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:04:48 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:48 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:04:56 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:56 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:04:56 page: Failed to load resource: the server responded with a status of 400 ()
+15:04:56 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:05:04 page: Failed to load resource: the server responded with a status of 400 ()
+15:05:04 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:05:04 page: Failed to load resource: the server responded with a status of 400 ()
+15:05:04 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:05:11 page: Failed to load resource: the server responded with a status of 400 ()
+15:05:11 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:05:11 page: Failed to load resource: the server responded with a status of 400 ()
+15:05:11 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:06:55 page: SHOTS: 1:none 2:none 3:move-run 4:none 5:none
+15:06:55 Joining 3085 frames (102.8 s)
+15:07:14 LENGTH: 102.830000 s
+15:07:14 Episode 104 done: Tempting the Ruthless CEO - Episode 104: The Pulse of Sacrifice
+15:07:14 Episode 2: writing script
+15:12:32 page: Failed to load resource: the server responded with a status of 503 ()
+15:13:13 page: Failed to load resource: the server responded with a status of 503 ()
+15:14:20 page: Failed to load resource: the server responded with a status of 503 ()
+15:14:42 page: Failed to load resource: the server responded with a status of 503 ()
+15:15:23 page: Failed to load resource: the server responded with a status of 503 ()
+15:18:18 page: Script try 1: 5 scenes, 189 words (want 138)
+15:18:18 page: SCRIPT: 5 scenes, 20 lines, 189 words; actions: Julian slams Sebastian violently against the shattered marble fireplace, ripping the kill-switch console from his grip and throwing it across the marble floor. | Victoria Sterling snatches a heavy iron poker from the hearth and strikes Sebastian's wris
+15:18:19 page: Failed to load resource: the server responded with a status of 402 ()
+15:18:19 page: Scene 1: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:18:19 page: Failed to load resource: the server responded with a status of 402 ()
+15:18:19 page: Scene 2: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:18:19 page: Failed to load resource: the server responded with a status of 402 ()
+15:18:19 page: Scene 5: Pollinations error 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref
+15:18:19 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:19 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:19 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:19 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:24 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:24 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:24 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:24 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:30 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:30 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:30 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:30 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:39 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:39 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:40 page: Failed to load resource: the server responded with a status of 400 ()
+15:18:40 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:18:45 page: Failed to load resource: the server responded with a status of 429 ()
+15:19:05 page: Failed to load resource: the server responded with a status of 429 ()
+15:20:01 page: Failed to load resource: the server responded with a status of 400 ()
+15:20:01 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:20:01 page: Failed to load resource: the server responded with a status of 400 ()
+15:20:01 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:20:13 page: Failed to load resource: the server responded with a status of 400 ()
+15:20:13 page: gemini-3.8-flash-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:20:13 page: Failed to load resource: the server responded with a status of 400 ()
+15:20:13 page: gemini-3.8-flash-lite-tts: Gemini 400: Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents. — trying next model
+15:20:18 page: Failed to load resource: the server responded with a status of 429 ()
+15:20:18 page: gemini-3.8-flash-tts: Daily free limit reached for voices (Google says wait about 17 h). Try again later (or add billing to your Gemini key). — trying next model
+15:22:14 CRASH: ProtocolError: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.
+    at <instance_members_initializer> (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:97:14)
+    at new Callback (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:101:16)
+    at CallbackRegistry.create (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:20:26)
+    at Connection._rawSend (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Connection.js:89:26)
+    at CdpCDPSession.send (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/CDPSession.js:65:33)
+    at #evaluate (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/ExecutionContext.js:360:50)
+    at ExecutionContext.evaluate (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/ExecutionContext.js:275:36)
+    at IsolatedWorld.evaluate (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/IsolatedWorld.js:97:30)
+    at CdpFrame.evaluate (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/api/Frame.js:345:43)
+    at CdpFrame.<anonymous> (file:///home/runner/work/Automation-app/Automation-app/cloud/node_modules/puppeteer-core/lib/esm/puppeteer/util/decorators.js:101:27)
